@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/forextrading/static/css/main.010541b7.css",
+    "main.js": "/forextrading/static/js/main.cebdc247.js",
+    "static/js/453.9809b842.chunk.js": "/forextrading/static/js/453.9809b842.chunk.js",
+    "static/media/img5.png": "/forextrading/static/media/img5.500758dfbceedc24200f.png",
+    "static/media/profile.png": "/forextrading/static/media/profile.fcb43e1ef5acaaa3015f.png",
+    "index.html": "/forextrading/index.html",
+    "main.010541b7.css.map": "/forextrading/static/css/main.010541b7.css.map",
+    "main.cebdc247.js.map": "/forextrading/static/js/main.cebdc247.js.map",
+    "453.9809b842.chunk.js.map": "/forextrading/static/js/453.9809b842.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.010541b7.css",
+    "static/js/main.cebdc247.js"
+  ]
+}
